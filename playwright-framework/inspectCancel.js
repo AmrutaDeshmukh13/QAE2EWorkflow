@@ -1,0 +1,25 @@
+﻿const { chromium } = require('@playwright/test');
+(async () => {
+  const browser = await chromium.launch();
+  const page = await browser.newPage();
+  await page.goto('https://www.saucedemo.com/');
+  await page.fill('#user-name', 'standard_user');
+  await page.fill('#password', 'secret_sauce');
+  await page.click('#login-button');
+  await page.waitForURL('**/inventory.html');
+  await page.click('.inventory_item button');
+  await page.click('.shopping_cart_link');
+  await page.waitForURL('**/cart.html');
+  await page.click('[data-test="checkout"]');
+  await page.waitForURL('**/checkout-step-one.html');
+  await page.fill('[data-test="firstName"]', 'Amruta');
+  await page.fill('[data-test="lastName"]', 'Deshmukh');
+  await page.fill('[data-test="postalCode"]', '411001');
+  await page.click('[data-test="continue"]');
+  await page.waitForURL('**/checkout-step-two.html');
+  const cancel = page.locator('[data-test="cancel"]');
+  console.log('cancel tag', await cancel.evaluate(el => el.tagName));
+  await cancel.click();
+  console.log('final url', page.url());
+  await browser.close();
+})();

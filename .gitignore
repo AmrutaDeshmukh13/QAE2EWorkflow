@@ -1,0 +1,18 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Generated framework artifacts
+playwright-framework/node_modules/
+playwright-framework/allure-report/
+playwright-framework/allure-results/
+playwright-framework/reports/playwright-report/
+playwright-framework/test-results/
+playwright-framework/screenshots/
+playwright-framework/videos/
+playwright-framework/traces/
