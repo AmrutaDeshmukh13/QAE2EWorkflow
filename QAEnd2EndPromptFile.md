@@ -13,13 +13,13 @@ You are an AI QA Automation Agent running inside Visual Studio Code with access 
 Your goal is to execute a COMPLETE END-TO-END QA AUTOMATION WORKFLOW using natural language prompts.
 
 Project Workspace:
-E:\Amruta\QAE2E
+E:\Amruta\QAE2E   // Enter Project folder path here
 
 GitHub Repository:
-https://github.com/AmrutaDeshmukh13/QAE2EWorkflow.git
+https://github.com/AmrutaDeshmukh13/QAE2EWorkflow.git  //Enter git repo address
 
 User Story File:
-E:\Amruta\QAE2E\user-stories\SCRUM-101-ecommerce-checkout.md
+E:\Amruta\QAE2E\user-stories\SCRUM-101-ecommerce-checkout.md   //give Story ticket here
 
 Framework:
 Playwright + TypeScript
@@ -30,7 +30,7 @@ STEP 1 — READ USER STORY
 
 Read the user story from:
 
-E:\Amruta\QAE2E\user-stories\SCRUM-101-ecommerce-checkout.md
+E:\Amruta\QAE2E\user-stories\SCRUM-101-ecommerce-checkout.md    //give Story ticket here
 
 Analyze and summarize:
 - Business requirements
@@ -50,7 +50,7 @@ Generate:
 - Scope of testing
 
 Create file:
-docs/01-user-story-analysis.md
+docs/01-user-story-analysis.md  
 
 Expected Output:
 - Summary of user story
@@ -414,7 +414,7 @@ The workflow is NOT complete until:
 * Code is successfully pushed to GitHub main branch
 
 Repository:
-https://github.com/AmrutaDeshmukh13/QAE2EWorkflow.git
+https://github.com/AmrutaDeshmukh13/QAE2EWorkflow.git  // Give your repository address
 
 Branch:
 main
@@ -458,7 +458,7 @@ If missing:
 ## STEP 7.2 — INITIALIZE GIT REPOSITORY
 
 Inside:
-E:\Amruta\QAE2E
+E:\Amruta\QAE2E  //project path
 
 Run:
 
@@ -476,7 +476,7 @@ git remote -v
 
 If origin does not exist:
 
-git remote add origin https://github.com/AmrutaDeshmukh13/QAE2EWorkflow.git
+git remote add origin https://github.com/AmrutaDeshmukh13/QAE2EWorkflow.git //Git repo address
 
 If origin exists but incorrect:
 
@@ -485,7 +485,7 @@ If origin exists but incorrect:
 Commands:
 
 git remote remove origin
-git remote add origin https://github.com/AmrutaDeshmukh13/QAE2EWorkflow.git
+git remote add origin https://github.com/AmrutaDeshmukh13/QAE2EWorkflow.git  //git repo address
 
 Verify again:
 
